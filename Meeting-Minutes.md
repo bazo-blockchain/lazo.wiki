@@ -10,10 +10,20 @@ If not mentioned otherwise, the following people did attend to the meeting: Remo
 Kickoff Meeting
 
 **Goal:**
-First introduction to the topic. Gather required information and specify which project methods and technologies will be used in this bachelors thesis. 
+- First introduction to the topic
+- Gather required information
+- Specify which project methods and technologies will be used
+- Move Repo to Bazo Repo
 
 **Questions & Answers:**
 None
+
+**Proposals:**
+- Use an agile project management method
+- Use Minimum Viable Product to build software
+- Use Go as programming language
+- Use Travis CI
+- Use Sonar Cube
 
 **Conclusion & Decisions:**
 
