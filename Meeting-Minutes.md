@@ -14,6 +14,7 @@ Kickoff Meeting
 - Gather required information
 - Specify which project methods and technologies will be used
 - Move Repo to Bazo Repo
+- Give Thomas an Overview over the current project state (Structure, Documents a.s.o.)
 
 **Questions & Answers:**
 None
