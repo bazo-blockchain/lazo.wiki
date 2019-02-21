@@ -1,4 +1,4 @@
-# General Information
+## General Information
 
 We schedules a weekly meeting together with our supervisor, Thomas Bocek. The meeting takes place every Thursday at 10:20 a.m. CET in Thomas' office.
 
