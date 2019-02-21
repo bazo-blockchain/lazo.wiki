@@ -28,6 +28,7 @@ Kickoff Meeting
 - Use Sonar Cube
 
 **Conclusion & Decisions:**
+- @OffChain: Client Local Variables (Not stored in Blockchain)
 
 **Weekly Goal:**
 - Define the Task, create Project Structure, integrate CI and SonarCube and finish project plan and risk analysis
