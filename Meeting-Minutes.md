@@ -17,7 +17,7 @@ Kickoff Meeting
 - Give Thomas an Overview over the current project state (Structure, Documents a.s.o.)
 
 **Questions & Answers:**
-None
+- Definition of Task (Aufgabestellung)
 
 **Proposals:**
 - Use an agile project management method
