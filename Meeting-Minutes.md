@@ -29,6 +29,7 @@ Kickoff Meeting
 
 **Conclusion & Decisions:**
 - @OffChain: Client Local Variables (Not stored in Blockchain)
+- Primary Goal is to have a running MVP
 
 **Weekly Goal:**
 - Define the Task, create Project Structure, integrate CI and SonarCube and finish project plan and risk analysis
