@@ -46,5 +46,7 @@ Define core language features
 
 **Conclusion & Decisions:**
 
+**Weekly Goal:**
+
 
 
