@@ -29,5 +29,22 @@ Kickoff Meeting
 
 **Conclusion & Decisions:**
 
+**Weekly Goal:**
+- Define the Task, create Project Structure, integrate CI and SonarCube and finish project plan and risk analysis
+
+### Week 2:
+**Topic:** 
+Define core language features
+
+**Goal:**
+- Give Thomas an Overview over the current project state (Structure, Documents a.s.o.)
+- Define core features of the language which the minimal compiler should fulfill
+
+**Questions & Answers:**
+
+**Proposals:**
+
+**Conclusion & Decisions:**
+
 
 
