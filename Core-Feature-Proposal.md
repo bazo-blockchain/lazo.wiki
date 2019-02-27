@@ -1,0 +1,17 @@
+This is a proposal which specifies the core features of the language. Those features will be implemented first. All other features are implemented later.
+
+**Core Features**
+* contract
+* arithmetic operations (+/-/*///%)
+* comparison operattions (<, >, <=, >=, ==, !=)
+* variable declaration without structs (int, bool, string, array, address, map a.s.o.)
+* function declaration
+* return statements
+* structural statements (if, else a.s.o)
+* array and map access
+* call statement
+
+
+**Questions**
+* What do you think about version? I guess it's not required as a core feature and easy to add later
+* Is the constructor a core feature? It is really helpful (e.g. set owner) but is it required as core feature?
