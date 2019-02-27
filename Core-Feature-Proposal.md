@@ -10,6 +10,7 @@ This is a proposal which specifies the core features of the language. Those feat
 * structural statements (if, else a.s.o)
 * array and map access
 * call statement
+* assignment
 
 
 **Questions**
