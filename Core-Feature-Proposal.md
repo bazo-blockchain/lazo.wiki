@@ -5,12 +5,12 @@ This is a proposal which specifies the core features of the language. Those feat
 * arithmetic operations (+/-/*///%)
 * comparison operattions (<, >, <=, >=, ==, !=)
 * negation (!)
-* variable declaration without structs (int, bool, string, array, address, map a.s.o.)
+* variable declaration without structs, map, array (int, bool, string, address, a.s.o.)
 * function declaration
 * return statements
 * structural statements (if, else a.s.o)
-* array and map access
 * call statement
+* variable access
 * assignment
 
 
