@@ -7,7 +7,7 @@ This is a proposal which specifies the core features of the language. Those feat
 * negation (!)
 * variable declaration without structs, map, array (int, bool, string, address, a.s.o.)
 * function declaration
-* return statements
+* return statements (multiple)
 * structural statements (if, else a.s.o)
 * call statement
 * variable access
