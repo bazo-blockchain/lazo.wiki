@@ -15,6 +15,6 @@ This is a proposal which specifies the core features of the language. Those feat
 
 
 **Questions**
-* What do you think about version? I guess it's not required as a core feature and easy to add later
-* Is the constructor a core feature? It is really helpful (e.g. set owner) but is it required as core feature?
-* Is it easier to implement single return values first or should we directly start with multiple return values?
+* What do you think about version? I guess it's not required as a core feature and easy to add later - Can be postponed.
+* Is the constructor a core feature? It is really helpful (e.g. set owner) but is it required as core feature? - No.
+* Is it easier to implement single return values first or should we directly start with multiple return values? - Do multiple right away.
