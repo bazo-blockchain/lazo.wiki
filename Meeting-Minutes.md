@@ -50,5 +50,20 @@ Define core language features
 
 **Weekly Goal:**
 
+### Week 3:
+**Topic:** 
+
+**Goal:**
+
+**Questions & Answers:**
+
+* "elif" instead of "else if", ok?
+
+**Proposals:**
+
+**Conclusion & Decisions:**
+
+**Weekly Goal:**
+
 
 
