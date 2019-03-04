@@ -56,8 +56,7 @@ Define core language features
 **Goal:**
 
 **Questions & Answers:**
-
-* "elif" instead of "else if", ok?
+- ...
 
 **Proposals:**
 
