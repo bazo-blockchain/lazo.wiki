@@ -34,6 +34,8 @@ Kickoff Meeting
 **Weekly Goal:**
 - Define the Task, create Project Structure, integrate CI and SonarCube and finish project plan and risk analysis
 
+---
+
 ### Week 2:
 **Topic:** 
 Define core language features
@@ -43,15 +45,14 @@ Define core language features
 - Define core features of the language which the minimal compiler should fulfill
 
 **Questions & Answers:**
-
-**Proposals:**
-
-**Conclusion & Decisions:**
+See https://github.com/bazo-blockchain/lazo/wiki/Core-Feature-Proposal
 
 **Weekly Goal:**
+- Implement *Lexer* for the core features
 
+---
 ### Week 3:
-**Topic:** 
+**Topic:** Lexer & Parser
 
 **Goal:**
 
