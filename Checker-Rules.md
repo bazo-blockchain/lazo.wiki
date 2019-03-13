@@ -1,11 +1,11 @@
 Phase 1: Symbol Construction
 ----------------------------
-
-* Register Declarations
+* Register Built-ins
   * Built-in types (int, string etc.)
   * Built-in methods (x)
   * Built-in constants (x)
   * Built-in fields (x)
+* Register Declarations
   * Register Contract / Class
     * Fields
     * Methods
