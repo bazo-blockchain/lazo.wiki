@@ -55,15 +55,23 @@ See https://github.com/bazo-blockchain/lazo/wiki/Core-Feature-Proposal
 **Topic:** Lexer & Parser
 
 **Goal:**
-
-**Questions & Answers:**
-- ...
-
-**Proposals:**
-
-**Conclusion & Decisions:**
+- Present the current state of Lexer & Parser
 
 **Weekly Goal:**
+- Complete Lexer & Parser implementations
+
+---
+
+### Week 4:
+**Topic:** Checker
+
+**Goal:**
+- Code feedback from Thomas
+- Present the current state of Checker (Symbol construction phase)
+- Discuss [Checker Rules](https://github.com/bazo-blockchain/lazo/wiki/Checker-Rules) for the first version
+
+**Weekly Goal:**
+- Complete Checker implementation
 
 
 
