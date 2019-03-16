@@ -1,4 +1,4 @@
-This section documents the changes/extention to the [Lazo Specification v1.0](https://github.com/bazo-blockchain/lazo-specification/releases/download/v1.0/Language.Specification-v1.pdf)
+This page documents the changes/extention to the [Lazo Specification v1.0](https://github.com/bazo-blockchain/lazo-specification/releases/download/v1.0/Language.Specification-v1.pdf)
 
 #### 1. No shadowing of function local variables inside sub statement blocks (e.g. if)
 
@@ -16,8 +16,7 @@ function void test() {
 
  if(true) {
    int y
- }
- else {
+ } else {
    int y // <-- not allowed
  }
 }
