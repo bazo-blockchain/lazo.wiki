@@ -73,5 +73,32 @@ See https://github.com/bazo-blockchain/lazo/wiki/Core-Feature-Proposal
 **Weekly Goal:**
 - Complete Checker implementation
 
+---
+
+### Week 5:
+**Topic:** Checker & Code Generator
+
+**Absent**: Remo Pfister
+
+**Goal**:
+- Present the current state of Checker (Type Resolution, Designator Resolution & Type Checker)
+- Discuss about VM integration and contract execution on blockchain
+
+**Decisions**:
+- Function hash: first 4 bytes of SHA-3 hash of return types, function name and parameter types
+  - `()test()`
+  - `(int)test(int,bool)`
+  - `(int,int)test(int,bool)`
+- Differentiate between constract creation and function call at the beginning of the byte code
+  - Contract creation --> jump to constructor
+  - Function call --> jump to function (VM doesn't support this at the moment. It requires a map of function hash and byte position on contract)
+
+**Weekly Goal**
+- Generate Bazo byte code
+
+
+
+
+
 
 
