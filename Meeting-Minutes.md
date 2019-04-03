@@ -96,9 +96,32 @@ See https://github.com/bazo-blockchain/lazo/wiki/Core-Feature-Proposal
 **Weekly Goal**
 - Generate Bazo byte code
 
+---
+
+### Week 6:
+**Topic:** Code Generator
+
+**Goal**:
+- Present the current state of Generator
+- Discuss about the issues with the Bazo VM and next steps
+
+**Decisions**:
+- Adapt and extend the current Bazo VM for better high-level language support
+
+**Weekly Goal**
+- Technical documentation of the current compiler version
+
+---
+
+### Week 7:
+**Topic:** Technical Documentation
+
+**Goal**:
+- Present the technical documentation
+
+**Decisions**:
 
 
-
-
+**Weekly Goal**
 
 
