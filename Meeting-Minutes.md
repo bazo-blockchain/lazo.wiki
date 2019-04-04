@@ -120,8 +120,10 @@ See https://github.com/bazo-blockchain/lazo/wiki/Core-Feature-Proposal
 - Present the technical documentation
 
 **Decisions**:
-
+- Refactor lazo compiler
+- Fix Bazo VM issues and extend the opcodes
 
 **Weekly Goal**
-
+- Finish documentation
+- Refactoring
 
