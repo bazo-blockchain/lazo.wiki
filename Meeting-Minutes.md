@@ -127,3 +127,21 @@ See https://github.com/bazo-blockchain/lazo/wiki/Core-Feature-Proposal
 - Finish documentation
 - Refactoring
 
+---
+
+### Week 8:
+
+**Topic**:
+- Lazo Refactoring
+- Bazo VM fixes and improvements
+- Update Lazo Generator with the new opcodes
+
+**Questions**:
+- LoadSt changes: https://github.com/bazo-blockchain/bazo-vm/issues/4
+
+**Decisions**:
+- TBD
+
+**Weekly Goal**
+- Documentation ?
+- Definition of new features ?
