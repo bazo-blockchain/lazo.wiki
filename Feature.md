@@ -1,3 +1,4 @@
+# Core Feature Proposal
 This is a proposal which specifies the core features of the language. Those features will be implemented first. All other features are implemented later.
 
 **Core Features**
@@ -21,3 +22,14 @@ This is a proposal which specifies the core features of the language. Those feat
 * Should we implement default values in the core version? - No, as dynamic values are possible.
 
 Thomas - "For me, Core is really just creating a contract with a function that adds two integers and returns it."
+
+# Additional Features in order
+1. Function Call
+2. VM support Multiple Return values
+3. Designator
+4. this keyword
+5. Constructor
+6. Array
+7. Map
+8. Struct
+
