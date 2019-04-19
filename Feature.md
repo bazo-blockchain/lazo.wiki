@@ -2,8 +2,8 @@
 This is a proposal which specifies the core features of the language. Those features will be implemented first. All other features are implemented later.
 
 **Core Features**
-* contract ✅
-* arithmetic operations (+/-/*///%) ✅
+* contract
+* arithmetic operations (+/-/*///%)
 * comparison operattions (<, >, <=, >=, ==, !=)
 * negation (!)
 * variable declaration without structs, map, array (int, bool, string, address, a.s.o.)
@@ -24,8 +24,8 @@ This is a proposal which specifies the core features of the language. Those feat
 Thomas - "For me, Core is really just creating a contract with a function that adds two integers and returns it."
 
 # Additional Features (sorted by implementation order)
-1. Function Call
-2. VM support Multiple Return values
+1. Function Call ✅
+2. VM support Multiple Return values ✅
 3. Designator
 4. this keyword
 5. Constructor
