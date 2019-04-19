@@ -2,8 +2,8 @@
 This is a proposal which specifies the core features of the language. Those features will be implemented first. All other features are implemented later.
 
 **Core Features**
-* contract
-* arithmetic operations (+/-/*///%)
+* contract ✅
+* arithmetic operations (+/-/*///%) ✅
 * comparison operattions (<, >, <=, >=, ==, !=)
 * negation (!)
 * variable declaration without structs, map, array (int, bool, string, address, a.s.o.)
@@ -32,4 +32,3 @@ Thomas - "For me, Core is really just creating a contract with a function that a
 6. Array
 7. Map
 8. Struct
-
