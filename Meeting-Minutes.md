@@ -140,8 +140,19 @@ See https://github.com/bazo-blockchain/lazo/wiki/Core-Feature-Proposal
 - LoadSt changes: https://github.com/bazo-blockchain/bazo-vm/issues/4
 
 **Decisions**:
-- TBD
+- New compiler features are defined: https://github.com/bazo-blockchain/lazo/wiki/Feature#additional-features-sorted-by-implementation-order
 
 **Weekly Goal**
-- Documentation ?
-- Definition of new features ?
+- Fix VM and Miner
+- Implement new compiler features one after the other
+
+### Week 9:
+
+The meeting did not take place.
+
+---
+
+### Week 10:
+
+**Topic**:
+- TBD
