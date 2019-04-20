@@ -146,6 +146,8 @@ See https://github.com/bazo-blockchain/lazo/wiki/Core-Feature-Proposal
 - Fix VM and Miner
 - Implement new compiler features one after the other
 
+---
+
 ### Week 9:
 
 The meeting did not take place.
