@@ -33,7 +33,7 @@ Thomas - "For me, Core is really just creating a contract with a function that a
 7. Map
 8. Struct ✅
 9. address 
-10. Expressions (Missing)
+10. Expressions (Rest)
 11. Else If Support
 12. Builtins -> msg, value, block a.s.o.
 13. For
