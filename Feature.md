@@ -32,7 +32,6 @@ Thomas - "For me, Core is really just creating a contract with a function that a
 6. Array
 7. Map
 8. Struct ✅
----------------------------------------- Second Part
 9. address 
 10. Expressions (Missing)
 11. Else If Support
