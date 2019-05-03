@@ -26,9 +26,20 @@ Thomas - "For me, Core is really just creating a contract with a function that a
 # Additional Features (sorted by implementation order)
 1. Function Call ✅
 2. VM support Multiple Return values ✅
-3. Designator
-4. this keyword
-5. Constructor
+3. Designator ✅
+4. this keyword ✅
+5. Constructor ✅
 6. Array
 7. Map
-8. Struct
+8. Struct ✅
+---------------------------------------- Second Part
+9. address 
+10. Expressions (Missing)
+11. Else If Support
+12. Builtins -> msg, value, block a.s.o.
+13. For
+14. Foreach
+15. Annotations
+16. Builtin Errors
+17. Interfaces
+18. Custom Errors
