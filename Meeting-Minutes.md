@@ -157,4 +157,37 @@ The meeting did not take place.
 ### Week 10:
 
 **Topic**:
-- TBD
+- What we have done in the past two weeks
+- Bugfixes in VM & Miner
+- Go Module Usage in VM & Miner
+- Reference Types in the VM
+
+**Questions**:
+
+**Decisions**:
+- We created Github Issues for the troubles discussed
+
+**Weekly Goal**
+- Fix VM and Miner
+- Implement structs and arrays as far as we get
+
+### Week 11:
+
+The meeting was postponed to friday afternoon.
+
+**Topic**:
+- SetContractVariables in Miner had an implementation issue
+- Solution for Struct Initialization Loops (Person in Person). Null Type, Nil in Background or Default Struct.
+- Feature Priorization
+
+**Questions**:
+- Should we implement structs using null types, nil or with a default struct? 
+- Are null checks now required?
+- Should we allow Contract variables initialization outside of the construction or functions?
+
+**Decisions**:
+- We will try to use default structs to break the initialization loop
+
+**Weekly Goal**
+- Fix VM and Miner
+- Implement new compiler features one after the other
