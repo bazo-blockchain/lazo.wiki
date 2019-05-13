@@ -186,8 +186,17 @@ The meeting was postponed to friday afternoon.
 - Should we allow Contract variables initialization outside of the construction or functions?
 
 **Decisions**:
-- We will try to use default structs to break the initialization loop
+- We will try to use default structs to break the initialization loop. To do this, big changes in the vm are required, therefore an issue is created.
 
 **Weekly Goal**
 - Fix VM and Miner
 - Implement new compiler features one after the other
+
+### Week 12:
+
+**Topic**:
+- Status Update
+- Issues we have with arrays
+
+**Weekly Goal**
+- Implement further features
