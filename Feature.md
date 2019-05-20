@@ -19,12 +19,16 @@ The features will be implemented first. Other features will be implemented in la
 Thomas Bocek - "For me, Core is really just creating a contract with a function that adds two integers and returns it."
 
 # Additional Features (sorted by implementation order)
+This is an ordered list of additional features. The order expresses the priorization.
+
+Note: Features flagged with ✅ are considered as done
+
 1. Function Call ✅
 2. VM support Multiple Return values ✅
 3. Designator ✅
 4. this keyword ✅
 5. Constructor ✅
-6. Array ✅
+6. Array ✅ (Nested Arrays are partially done)
 7. Map ✅
 8. Struct ✅
 9. Expressions (Rest) ✅
