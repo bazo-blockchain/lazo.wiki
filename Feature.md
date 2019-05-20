@@ -29,11 +29,11 @@ Thomas - "For me, Core is really just creating a contract with a function that a
 3. Designator ✅
 4. this keyword ✅
 5. Constructor ✅
-6. Array
-7. Map
+6. Array ✅
+7. Map ✅
 8. Struct ✅
-9. address 
-10. Expressions (Rest)
+9. Expressions (Rest) ✅
+10. address 
 11. Else If Support
 12. Builtins -> msg, value, block a.s.o.
 13. For
