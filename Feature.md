@@ -28,7 +28,7 @@ Note: Features flagged with ✅ are considered as done
 3. Designator ✅
 4. this keyword ✅
 5. Constructor ✅
-6. Array ✅ (Nested Arrays are partially done)
+6. Array ✅ (Nested arrays are partially done as the virtual machine does not yet support it)
 7. Map ✅
 8. Struct ✅
 9. Expressions (Rest) ✅
