@@ -171,6 +171,8 @@ The meeting did not take place.
 - Fix VM and Miner
 - Implement structs and arrays as far as we get
 
+---
+
 ### Week 11:
 
 The meeting was postponed to friday afternoon.
@@ -192,6 +194,8 @@ The meeting was postponed to friday afternoon.
 - Fix VM and Miner
 - Implement new compiler features one after the other
 
+---
+
 ### Week 12:
 
 **Topic**:
@@ -200,6 +204,8 @@ The meeting was postponed to friday afternoon.
 
 **Weekly Goal**
 - Implement further features
+
+---
 
 ### Week 13:
 
