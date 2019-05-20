@@ -1,5 +1,5 @@
-# Core Feature Proposal
-This is a proposal which specifies the core features of the language. Those features will be implemented first. All other features are implemented later.
+# Core Features
+The features contained in the following list specify the core compiler. Those features will be considered as the base of the language and are required to be able to write (very primitive) smart contracts.
 
 **Core Features**
 * contract
@@ -14,14 +14,9 @@ This is a proposal which specifies the core features of the language. Those feat
 * variable access
 * assignment
 
+The features will be implemented first. Other features will be implemented in later phases.
 
-**Questions**
-* What do you think about version? I guess it's not required as a core feature and easy to add later - Can be postponed.
-* Is the constructor a core feature? It is really helpful (e.g. set owner) but is it required as core feature? - No.
-* Is it easier to implement single return values first or should we directly start with multiple return values? - Do multiple right away.
-* Should we implement default values in the core version? - No, as dynamic values are possible.
-
-Thomas - "For me, Core is really just creating a contract with a function that adds two integers and returns it."
+Thomas Bocek - "For me, Core is really just creating a contract with a function that adds two integers and returns it."
 
 # Additional Features (sorted by implementation order)
 1. Function Call ✅
@@ -42,3 +37,4 @@ Thomas - "For me, Core is really just creating a contract with a function that a
 16. Builtin Errors
 17. Interfaces
 18. Custom Errors
+19. ...
