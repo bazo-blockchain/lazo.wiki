@@ -200,3 +200,9 @@ The meeting was postponed to friday afternoon.
 
 **Weekly Goal**
 - Implement further features
+
+### Week 13:
+
+The meeting did not take place.
+
+---
