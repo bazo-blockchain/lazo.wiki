@@ -1,3 +1,5 @@
+**Note**: On this page you can find information about the core features of the compiler. You can also find a prioritized list of additional features for the lazo compiler. Some of them have already been implemented.
+
 # Core Features
 The features contained in the following list specify the core compiler. Those features will be considered as the base of the language and are required to be able to write (very primitive) smart contracts.
 
