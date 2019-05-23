@@ -209,6 +209,26 @@ The meeting was postponed to friday afternoon.
 
 ### Week 13:
 
-The meeting did not take place.
+The meeting did not take place as Thomas was at a conference. 
+
+---
+
+### Week 14:
+
+**Topic**:
+- Abstract + Management Summary
+- Presentation
+- Show current state of documentation and code
+- Feature Freeze
+- Feature Priorization
+- Individual Reports
+
+**Questions**:
+- How long should the presentation be?
+
+**Decisions**:
+
+**Weekly Goal**
+- Implement and Test Generator for Expressions
 
 ---
